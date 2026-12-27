@@ -1,0 +1,1 @@
+Day 1. I set up Python, Git, VS Code and GitHub.
